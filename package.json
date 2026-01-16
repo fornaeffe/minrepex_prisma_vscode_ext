@@ -1,0 +1,16 @@
+{
+  "name": "minrepex_prisma_vscode_ext",
+  "version": "1.0.0",
+  "description": "Minimal reproducible example for VSCode Prisma extension issue #1921",
+  "license": "ISC",
+  "author": "fornaeffe@gmail.com",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@prisma/client": "^7.2.0",
+    "prisma": "^7.2.0"
+  }
+}
